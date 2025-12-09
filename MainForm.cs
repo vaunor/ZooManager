@@ -12,6 +12,7 @@ namespace WindowsFormsApp2
     public partial class MainForm : Form
     {
         string dbPath = "Data Source=zoo.db";
+        // Добавлен комментарий для демонстрации работы с Git
 
         private DataGridView dgvAnimals = new DataGridView();
         private DataGridView dgvFeeding = new DataGridView();
